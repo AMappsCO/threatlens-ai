@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0a0a0f;
+    color: #ffffff;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-cyber-card/80 backdrop-blur-md border border-white/10 shadow-[0_0_15px_rgba(0,240,255,0.05)];
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+  }
+  
+  .border-glow {
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+  }
+}
+
+/* Custom Scrollbar for cyber theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1f33;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f0ff;
+}
