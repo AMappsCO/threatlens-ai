@@ -1,0 +1,30 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+
+# Auth
+python-jose[cryptography]
+bcrypt
+passlib[bcrypt]
+
+# Environment
+python-dotenv
+
+# HTTP requests
+requests
+
+# LangChain / RAG
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+faiss-cpu
+
+# ML / Embeddings
+sentence-transformers
+
+# Pydantic
+pydantic
